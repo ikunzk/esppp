@@ -1,7 +1,7 @@
 /*
  * @Author: yhy
  * @Date: 2025-09-29 17:58:16
- * @LastEditTime: 2025-10-01 03:00:40
+ * @LastEditTime: 2025-10-01 03:05:19
  * @LastEditors: your name
  * @Description: 
  * @FilePath: \sntp\main\main.c
@@ -136,7 +136,7 @@ void obtain_time(void)
     ESP_LOGE(TAG, "Waiting for initial time synchronization...");
     esp_netif_sntp_sync_wait(portMAX_DELAY);
 
-    ESP_LOGE(TAG, "Initial synchronization complete. SNTP will continue polling every 20s.");
+    ESP_LOGE(TAG, "Initial synchronization complete. SNTP will continue polling every 20.");
 }
 
 /**
